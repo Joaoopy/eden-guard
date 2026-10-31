@@ -1,6 +1,6 @@
 # EdenGuard — Bot Anti-Raid para Discord
 
-Bot modular de proteção para servidores Discord, construído com discord.js v14 e SQLite.
+Bot modular de proteção para servidores Discord, construído com discord.js v14 e SQLite (sql.js).
 
 ---
 
@@ -11,7 +11,6 @@ eden-guard/
 ├── src/
 │   ├── index.js              # Entry point — inicializa o client e carrega módulos
 │   ├── database.js           # Conexão e setup do SQLite
-│   ├── config.js             # Configurações padrão (fallback)
 │   │
 │   ├── modules/
 │   │   ├── antiRaid.js       # Detecção de mass-join
@@ -35,11 +34,10 @@ eden-guard/
 │   │
 │   └── utils/
 │       ├── logger.js         # Logger com timestamp e cores
-│       ├── embed.js          # Helper pra criar embeds padrão
-│       └── permissions.js    # Verifica permissões do bot
+│       └── embed.js          # Helper pra criar embeds padrão
 │
 ├── data/
-│   └── guard.db              # Banco SQLite (criado automaticamente)
+│   └── guard.db              # Banco SQLite (criado automaticamente, fora do versionamento)
 │
 ├── .env                      # TOKEN, CLIENT_ID
 ├── package.json
@@ -51,7 +49,7 @@ eden-guard/
 ## Setup
 
 ```bash
-npm install discord.js better-sqlite3 dotenv
+npm install
 ```
 
 `.env`:
